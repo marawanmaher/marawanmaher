@@ -13,10 +13,10 @@ My day-to-day sits at the intersection of three things: scaling the systems that
 
 ### Focus areas
 
-- **Post-training data** — pipelines, quality, and curation at frontier scale
-- **Evaluation** — reasoning, agentic, and code-generation benchmarks
-- **Applied AI research** — turning capability research into production systems
-- **Engineering leadership** — ML-native org design, hiring, technical strategy
+- **Post-training data**: pipelines, quality, and curation at frontier scale
+- **Evaluation**: reasoning, agentic, and code-generation benchmarks
+- **Applied AI research**: turning capability research into production systems
+- **Engineering leadership**: ML-native org design, hiring, technical strategy
 
 ### Elsewhere
 
